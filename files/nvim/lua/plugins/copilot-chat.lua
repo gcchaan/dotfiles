@@ -3,6 +3,7 @@ local in_japanese_plz = "日本語でお願いします。"
 return {
   "CopilotC-Nvim/CopilotChat.nvim",
   opts = {
+    model = "auto",
     prompts = {
       Explain = {
         prompt = "Write an explanation for the selected code as paragraphs of text." ..
